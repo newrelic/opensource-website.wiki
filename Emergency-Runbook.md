@@ -52,7 +52,7 @@ First, determine the desired previous build:
 
 1. Navigate to the [Releases](https://github.com/newrelic/opensource-website/releases) tab in the opensource-website repo.
 2. Determine which release to rollback to. Typically, this should be `latest_release - 1`. However, you might need to go back further. Click the commit hash (in this case, `12f5187`).
-  ![Releases](./images/screenshot_01.png)
+  ![Releases](https://github.com/newrelic/opensource-website/blob/develop/docs/images/screenshot_01.png)
 3. Use this commit message/hash value to locate the corresponding build in the Amplify Console.
   ![Commits](./images/screenshot_02.png)
 
