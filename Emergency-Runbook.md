@@ -18,9 +18,31 @@ Amplify is connected to the `master` and `deploy` branches, and has webhooks set
 
 > Note: Any commit with `[skip-cd]` will bypass the build process in Amplify.
 
-**Production** deployments are exclusively handled through merging a PR into the `master` branch. If an ad-hoc deployment is required, please reach out to a project maintainer.
+#### Production Deployment
+
+**Production** deployments are exclusively handled through merging a Pull Request into the `master` branch. If an ad-hoc deployment is required, please reach out to a project maintainer.
+
+**Opening a Pull Request**: the direction should be `develop` -> `master`. Once all checks have passed, merge via `Merge Pull Request` option (using `Create a merge commit` at the strategy). This will merge the commits in from develop (effectively "catching" `master` up with `develop`), plus issue the merge commit on top.
+
+**Merging**: use a [Conventional Commit](https://www.conventionalcommits.org/en/v1.0.0/) message indicating this is a release:
+
+```
+chore(release): updating production to vX.X.X
+```
+
+The intent is: semantic-release issued a new tag/release on the `develop` branch, so we are now promoting that to production. If for whatever reason there wasn't a release, include what the update is and provide the release at the end of the message:
+
+```
+chore(release): content updates but no new site features [vX.X.X]
+```
+
+> Note: Since semantic-release is only running on the `develop` branch, there won't be a new tag/release cut from the master branch. We might revisit this idea in the future if the tooling evolves.
+
+#### Staging Deployment
 
 **Staging** deployments will happen frequently, and should be used to QA changes prior to opening a Pull Request to `master`.
+
+These deployments happen automagically every time a commit is made to `develop`. This is handled via Amplify's Git-based continuous deployment.
 
 If it seems like builds/deploys should be occurring but aren't, please contact a project maintainer.
 
@@ -60,6 +82,7 @@ Steps to redeploy in Amplify:
 4. Find the appropriate build corresponding to the release you located from the repo releases. This is the build to roll back to. Click `Build #xxx` to select that build. In this case, you'd select `Build #10`.
   ![Builds](https://github.com/newrelic/opensource-website/blob/develop/docs/images/screenshot_04.png)
 5. Click `Redeploy this version`. Validate once the deploy is finished.
+6. Notify [The Open Source Team](https://newrelic.slack.com/archives/GNR5YH7HP) and the [@hero in #help-opensource](https://newrelic.slack.com/archives/C2XN6HL2G) of the rollback so we can address the underlying issue.
 
 ## Environments
 
@@ -95,13 +118,15 @@ Should you want New Relic Browser instrumentation while developing locally, you 
 
 ## Architecture
 
-The site is a combination of [template-generated pages](https://github.com/newrelic/opensource-website/tree/develop/src/templates) and [single pages](https://github.com/newrelic/opensource-website/tree/develop/src/pages) built using React, markup, and [MDX](https://mdxjs.com/). 
+The site is a combination of [template-generated pages](https://github.com/newrelic/opensource-website/tree/develop/src/templates) and [single pages](https://github.com/newrelic/opensource-website/tree/develop/src/pages) built using React, markup, and [MDX](https://mdxjs.com/).
 
-Beyond the CI/CD automation, GitHub Actions are used to keep the [stats data](https://github.com/newrelic/opensource-website/tree/develop/src/data/project-stats) related to each [project](https://github.com/newrelic/opensource-website/tree/develop/src/data/projects) updated on a [scheduled basis](https://github.com/newrelic/opensource-website/blob/develop/.github/workflows/ci.yml#L4). Some of the architecture consequences of that change are described [here](https://github.com/newrelic/opensource-website#design-choice-project-stats-automation-commits-will-appear-out-of-sync). 
+Beyond the CI/CD automation, GitHub Actions are used to keep the [stats data](https://github.com/newrelic/opensource-website/tree/develop/src/data/project-stats) related to each [project](https://github.com/newrelic/opensource-website/tree/develop/src/data/projects) updated on a [scheduled basis](https://github.com/newrelic/opensource-website/blob/develop/.github/workflows/ci.yml#L4). Some of the architecture consequences of that change are described [here](https://github.com/newrelic/opensource-website#design-choice-project-stats-automation-commits-will-appear-out-of-sync).
 
 ## Common Issues
 
 No issues yet!
 
-## How to get help
+## Help/Support Channels
 
+* [The Open Source Team](https://newrelic.slack.com/archives/GNR5YH7HP)
+* [@hero in #help-opensource](https://newrelic.slack.com/archives/C2XN6HL2G)
