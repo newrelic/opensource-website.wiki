@@ -15,7 +15,9 @@ This site is deployed utilizing Github Actions for continuous integration (CI) c
 * Docs/Wiki Sync
   * Triggered on pushes to `develop` branch when the `docs` directory changes
   * Triggered when wiki is edited (though this is discouraged - all changes _should_ happen in the docs directory via pull request)
-* Pull Request build/test/lint checking
+* Gatsby Build Service
+  * Triggered on pull requests and pushes
+* Pull Request test/lint checking
   * Triggered on pull requests being opened
 * Release management
   * Triggered on pushes to `develop` following the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) standard.
