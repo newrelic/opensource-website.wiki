@@ -29,11 +29,11 @@ Steps to redeploy in Gatsby Cloud:
 4. Find the appropriate build corresponding to the release you located from the repo releases. This is the build to roll back to. Click `Publish` to select that build for deployment.
    ![Builds](./images/screenshot_06.png)
 5. That should produce a pop up. Uncheck `Disable automatic deploys` and click `Publish`. ![Publish Pop Up](./images/screenshot_07.png)
-6. Notify the hero in [#help-deven-websites](https://newrelic.slack.com/archives/C01R2TB8BUZ) of the rollback so we can address the underlying issue.
+6. Notify the hero in [#help-documentation](https://newrelic.slack.com/archives/C0DSGL3FZ) of the rollback so we can address the underlying issue.
 
 ## Environments
 
-This project supports three environments, local development, staging (a.ka. development), and production.
+This project supports three environments, local development, staging (aka. development), and production.
 
 Note: When building the site, Gatsby coerces anything you've set in `NODE_ENV` to `production`
 
@@ -75,4 +75,4 @@ No issues yet!
 
 ## Help/Support Channels
 
-- [@hero in #help-deven-websites](https://newrelic.slack.com/archives/C01R2TB8BUZ)
+- [@hero in #help-documentation](https://newrelic.slack.com/archives/C0DSGL3FZ)
