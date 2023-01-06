@@ -4,7 +4,7 @@ This site is hosted on [Gatsby Cloud](https://www.gatsbyjs.com/products/cloud/).
 
 ## Alerts
 
-[Alerts](https://staging-one.newrelic.com/launcher/nrai.launcher?launcher=eyJhY2NvdW50SWQiOjEwMTc1MTA2fQ==&pane=eyJuZXJkbGV0SWQiOiJhbGVydGluZy11aS1jbGFzc2ljLnBvbGljaWVzIiwibmF2IjoiUG9saWNpZXMiLCJwb2xpY3lJZCI6IjUzNjE3In0=&sidebars[0]=eyJuZXJkbGV0SWQiOiJucmFpLm5hdmlnYXRpb24tYmFyIiwibmF2IjoiUG9saWNpZXMifQ==)
+[Alerts](https://staging-one.newrelic.com/nrai/alerts-classic/policies?account=10956800&state=c3d142f6-fb92-1167-cf8a-f006b1d5edba)
 
 To diagnose a particular alert, we've started a [Common Issues](#Common-Issues)
 
