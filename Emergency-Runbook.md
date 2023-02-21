@@ -4,7 +4,7 @@ This site is hosted on [Gatsby Cloud](https://www.gatsbyjs.com/products/cloud/).
 
 ## Alerts
 
-[Alerts](https://staging-one.newrelic.com/nrai/alerts-classic/policies?account=10956800&state=c3d142f6-fb92-1167-cf8a-f006b1d5edba)
+[Alerts](https://staging-one.newrelic.com/launcher/nrai.launcher?launcher=eyJhY2NvdW50SWQiOjEwMTc1MTA2fQ==&pane=eyJuZXJkbGV0SWQiOiJhbGVydGluZy11aS1jbGFzc2ljLnBvbGljaWVzIiwibmF2IjoiUG9saWNpZXMiLCJwb2xpY3lJZCI6IjUzNjE3In0=&sidebars[0]=eyJuZXJkbGV0SWQiOiJucmFpLm5hdmlnYXRpb24tYmFyIiwibmF2IjoiUG9saWNpZXMifQ==)
 
 To diagnose a particular alert, we've started a [Common Issues](#Common-Issues)
 
@@ -29,11 +29,11 @@ Steps to redeploy in Gatsby Cloud:
 4. Find the appropriate build corresponding to the release you located from the repo releases. This is the build to roll back to. Click `Publish` to select that build for deployment.
    ![Builds](./images/screenshot_06.png)
 5. That should produce a pop up. Uncheck `Disable automatic deploys` and click `Publish`. ![Publish Pop Up](./images/screenshot_07.png)
-6. Notify the hero in [#help-documentation](https://newrelic.slack.com/archives/C0DSGL3FZ) of the rollback so we can address the underlying issue.
+6. Notify the hero in [#help-deven-websites](https://newrelic.slack.com/archives/C01R2TB8BUZ) of the rollback so we can address the underlying issue.
 
 ## Environments
 
-This project supports three environments, local development, staging (aka. development), and production.
+This project supports three environments, local development, staging (a.ka. development), and production.
 
 Note: When building the site, Gatsby coerces anything you've set in `NODE_ENV` to `production`
 
@@ -75,4 +75,4 @@ No issues yet!
 
 ## Help/Support Channels
 
-- [@hero in #help-documentation](https://newrelic.slack.com/archives/C0DSGL3FZ)
+- [@hero in #help-deven-websites](https://newrelic.slack.com/archives/C01R2TB8BUZ)
